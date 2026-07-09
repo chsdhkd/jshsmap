@@ -1,0 +1,14 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#FFFDF5"/>
+  <rect x="60" y="70" width="680" height="360" rx="24" fill="#FFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="100" y="110" width="180" height="120" rx="18" fill="#FDE68A"/>
+  <rect x="320" y="110" width="180" height="120" rx="18" fill="#FEF3C7"/>
+  <rect x="540" y="110" width="140" height="120" rx="18" fill="#FDE68A"/>
+  <rect x="120" y="270" width="220" height="110" rx="18" fill="#FEF3C7"/>
+  <rect x="380" y="270" width="220" height="110" rx="18" fill="#FDE68A"/>
+  <text x="120" y="180" font-family="Arial" font-size="24" fill="#111">물리실</text>
+  <text x="342" y="180" font-family="Arial" font-size="24" fill="#111">화학실</text>
+  <text x="558" y="180" font-family="Arial" font-size="24" fill="#111">생물실</text>
+  <text x="138" y="330" font-family="Arial" font-size="24" fill="#111">실험실</text>
+  <text x="400" y="330" font-family="Arial" font-size="24" fill="#111">실습실</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="500" fill="#FFFDF5"/>
+  <rect x="60" y="70" width="680" height="360" rx="24" fill="#FFF" stroke="#E5E7EB" stroke-width="2"/>
+  <rect x="120" y="120" width="220" height="140" rx="18" fill="#FDE68A"/>
+  <rect x="380" y="120" width="240" height="140" rx="18" fill="#FEF3C7"/>
+  <rect x="120" y="290" width="220" height="100" rx="18" fill="#FEF3C7"/>
+  <rect x="380" y="290" width="240" height="100" rx="18" fill="#FDE68A"/>
+  <text x="142" y="190" font-family="Arial" font-size="24" fill="#111">기숙사</text>
+  <text x="402" y="190" font-family="Arial" font-size="24" fill="#111">회의실</text>
+  <text x="142" y="350" font-family="Arial" font-size="24" fill="#111">급식실</text>
+  <text x="400" y="350" font-family="Arial" font-size="24" fill="#111">휴게실</text>
+</svg>
